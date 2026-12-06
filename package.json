@@ -1,6 +1,6 @@
 {
   "name": "homebridge-rademacher-homepilot",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "rademacher homepilot plugin for homebridge: https://github.com/bombadiltom/homebridge-rademacher-homepilot",
   "license": "MIT",
   "keywords": [
@@ -40,8 +40,14 @@
     "homebridge": "^2.0.0",
     "typescript": "^6.0.3"
   },
-  "funding": {
-    "type": "paypal",
-    "url": "https://paypal.me/tlorenz"
-  }
+  "funding": [
+    {
+      "type": "paypal",
+      "url": "https://paypal.me/idiotentruppe"
+    },
+    {
+      "type": "buymeacoffee",
+      "url": "https://buymeacoffee.com/idiotentruppe"
+    }
+  ]
 }
