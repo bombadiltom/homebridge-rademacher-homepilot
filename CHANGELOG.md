@@ -1,4 +1,7 @@
 # Changelog
+## 1.0.4
+### update PayPal funding link and add Buy Me a Coffee
+
 ## 1.0.3
 ### coalesce redundant HTTP requests to the HomePilot gateway
 
