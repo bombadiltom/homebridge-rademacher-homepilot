@@ -40,8 +40,14 @@
     "homebridge": "^2.0.0",
     "typescript": "^6.0.3"
   },
-  "funding": {
-    "type": "paypal",
-    "url": "https://paypal.me/tlorenz"
-  }
+  "funding": [
+    {
+      "type": "paypal",
+      "url": "https://paypal.me/idiotentruppe"
+    },
+    {
+      "type": "buymeacoffee",
+      "url": "https://buymeacoffee.com/idiotentruppe"
+    }
+  ]
 }
